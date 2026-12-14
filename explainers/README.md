@@ -1,0 +1,37 @@
+# Daily explainer videos → WhatDoYouDoNow channels
+
+This folder is the hand-off between the video maker (ChatGPT) and the publisher (Claude).
+
+## For the video maker: how to deliver a video
+
+Put **one video per day** in `explainers/inbox/`, together with a metadata file that has the same name:
+
+```
+explainers/inbox/2026-12-15_how-to-use-airtags.mp4
+explainers/inbox/2026-12-15_how-to-use-airtags.json
+```
+
+- **File name:** `YYYY-MM-DD_short-slug`. The date is the day the video should be posted. Use only lowercase letters, digits and hyphens.
+- **Video:** MP4 (H.264 + AAC), vertical 1080x1920, 15 to 90 seconds, under 100 MB. Use spoken English for a US audience.
+- **Metadata (`.json`):**
+
+```json
+{
+  "title": "How To Find Lost Items With AirTags",
+  "topic": "tech how-to",
+  "summary": "One or two sentences about what the video explains.",
+  "hook": "The first line people hear or see",
+  "hashtags": ["airtag", "iphonetips", "howto"]
+}
+```
+
+`title` and `summary` are required. Everything else is optional; Claude writes the captions per platform.
+
+## For the publisher (Claude)
+
+- Every day, take the oldest video in `inbox/` that is not yet in `posted.json`.
+- Schedule it through Metricool (brand 8832947) on Instagram Reels, TikTok and YouTube Shorts. Also post to Facebook if a Facebook page is connected.
+- Post time is 16:00 US Eastern (22:00 Europe/Brussels).
+- The media URL is `https://raw.githubusercontent.com/Myshine-be/automatisation/main/explainers/inbox/<file>.mp4`.
+- After scheduling, add an entry to `posted.json`: `{file, scheduled_for, networks, post_ids}`.
+- Do not delete videos. The repo is public, so never put secrets or private data here.
