@@ -5,12 +5,14 @@
     "networks": [
       "instagram",
       "tiktok",
-      "youtube"
+      "youtube",
+      "facebook"
     ],
     "post_ids": {
       "instagram": 468259815,
       "tiktok": 468259837,
-      "youtube": 468259862
+      "youtube": 468259862,
+      "facebook": 468276142
     }
   }
 ]
