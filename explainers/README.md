@@ -35,3 +35,7 @@ explainers/inbox/2026-12-15_how-to-use-airtags.json
 - The media URL is `https://raw.githubusercontent.com/Myshine-be/automatisation/main/explainers/inbox/<file>.mp4`.
 - After scheduling, add an entry to `posted.json`: `{file, scheduled_for, networks, post_ids}`.
 - Do not delete videos. The repo is public, so never put secrets or private data here.
+
+## Channel watermark
+
+Every new video must include the burned-in text `@whatdoyoudonow` throughout, including the opening and ending. Use small readable semi-transparent white lettering with a subtle dark shadow. Keep it inside safe margins and clear of captions, titles, Canary, essential demonstration objects and platform interface regions. Verify the placement in beginning, middle and ending frames before delivery. Apply this to fallback videos too. Previously scheduled or posted videos do not need replacement for this change.
