@@ -1,7 +1,7 @@
 [
   {
     "file": "2026-12-14_round-airplane-windows.mp4",
-    "scheduled_for": "2026-12-14T22:00:00+01:00",
+    "scheduled_for": "2026-12-15T22:00:00+01:00",
     "networks": [
       "instagram",
       "tiktok",
@@ -9,10 +9,20 @@
       "facebook"
     ],
     "post_ids": {
-      "instagram": 468259815,
-      "tiktok": 468259837,
-      "youtube": 468259862,
-      "facebook": 468276142
+      "instagram": 469027786,
+      "tiktok": 469027820,
+      "youtube": 469027843,
+      "facebook": 469027861
+    },
+    "first_attempt": {
+      "scheduled_for": "2026-12-14T22:00:00+01:00",
+      "post_ids": {
+        "instagram": 468259815,
+        "tiktok": 468259837,
+        "youtube": 468259862,
+        "facebook": 468276142
+      },
+      "result": "failed: Metricool free-plan limit"
     }
   }
 ]
