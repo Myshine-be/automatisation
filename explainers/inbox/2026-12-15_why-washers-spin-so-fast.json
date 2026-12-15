@@ -1,0 +1,35 @@
+{
+  "title": "Why Does Your Washer Spin So Fast?",
+  "topic": "How a washing machine spin cycle removes water",
+  "summary": "Canary looks inside a washing machine to show the spinning drum, tiny holes, outer tub and drain pump. Removing more water during the spin leaves less moisture for the dryer.",
+  "hook": "Why does your washer spin like a tiny tornado?",
+  "hashtags": [
+    "howitworks",
+    "washingmachine",
+    "science",
+    "laundry",
+    "whatdoyoudonow"
+  ],
+  "language": "en-US",
+  "publication_date": "2026-12-15",
+  "voice": "Ana - US, natural pitch and speed, generated at text-to-speech.online",
+  "watermark": "@whatdoyoudonow, burned in for the full duration",
+  "duration_seconds": 24.05,
+  "inspiration_urls": [
+    "https://news.samsung.com/uk/samsung-presents-washing-machine-the-movie",
+    "https://www.youtube.com/watch?v=AdlkjApn8EA"
+  ],
+  "factual_urls": [
+    "https://www.energystar.gov/products/clothes_washers?qt-consumers_product_tab=2",
+    "https://media3.bosch-home.com/Documents/bosch.html?lang=en&matNumber=9001400436",
+    "https://www.bosch-home.com/gh/en/service/get-support/washing-machine-not-spinning",
+    "https://www.explainthatstuff.com/washingmachine.html"
+  ],
+  "topic_selection": {
+    "checked_on": "2026-12-15",
+    "basis": "Previously popular visual subject, not a claim that this exact topic is currently trending in the US. Samsung reported over three million views for full washing-cycle footage in its 2017 newsroom article. A newer explainer demonstrates continuing interest in the mechanism, without an unverified view-count claim.",
+    "comparison": "Compared washing-machine spin explanations with microwave-turntable explanations. The microwave search mainly returned dance/filter trends, a weaker match for the intended factual mechanism video. Laundry has directly relevant historical popularity evidence and primary appliance/energy sources.",
+    "originality": "New original wording and Ana recording. Reused the project's original 3D laundry assets with a new outer-tub cutaway detail, revised six-shot timing, effects and captions. No footage or narration copied from inspiration sources. This topic has not appeared in the repository inbox or posted history."
+  },
+  "visual_note": "Motion is slowed and water drops are enlarged for explanation. The cutaway is illustrative, not a simulation of a specific appliance."
+}
