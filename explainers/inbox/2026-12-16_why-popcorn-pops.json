@@ -1,0 +1,22 @@
+{
+  "title": "Why Does Popcorn Pop?",
+  "topic": "The science inside a popcorn kernel",
+  "summary": "Chef Canary opens up a popcorn kernel to show the moisture, starch and tough shell. Heating builds pressure until the shell bursts and the starch expands into a foam that cools into a crunchy puff.",
+  "hook": "How does a hard little kernel turn into fluffy popcorn?",
+  "hashtags": ["popcorn", "foodscience", "howitworks", "science", "whatdoyoudonow"],
+  "language": "en-US",
+  "publication_date": "2026-12-16",
+  "duration_seconds": 27.55,
+  "voice": "Ana - US, natural pitch and speed, generated at https://www.text-to-speech.online/",
+  "watermark": "@whatdoyoudonow burned in for the entire video",
+  "inspiration_urls": ["https://www.youtube.com/watch?v=p_7Qi3mprKQ"],
+  "factual_urls": ["https://www.exploratorium.edu/food/popping-popcorn", "https://www.sciencedirect.com/science/article/pii/S0733521083800071", "https://doi.org/10.1098/rsif.2014.1247"],
+  "topic_selection": {
+    "checked_on": "2026-12-16",
+    "basis": "Previously viral visual science subject. Retrieved YouTube result for The Slow Mo Guys' Popping Popcorn in super Slow Motion reported 24,310,444 views. This is historical popularity, not a claim of a current US trend.",
+    "comparison": "Compared popcorn with zipper mechanics. Retrieved Veritasium zipper video reported 9,984,889 views. Both have demonstrated interest. Popcorn was selected for its immediately visible transformation and a concise explanation supported by a science museum and original research.",
+    "alternative_url": "https://www.youtube.com/watch?v=9szhjhO9epA",
+    "originality": "New original script, Ana recording, custom kernel cutaway, heated moisture markers, opening hull, expanding starch foam and popcorn bowl. All animation and sound are generated from the Canary project; no source-video footage or narration is copied."
+  },
+  "visual_note": "Illustrative 3D cutaway. Blue dots indicate moisture distributed in starch, not free-standing droplets. Particle size, shell fragments, expansion speed and timing are exaggerated to make the explanation readable."
+}
