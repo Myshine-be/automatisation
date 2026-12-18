@@ -23,6 +23,13 @@
         "facebook": 468276142
       },
       "result": "failed: Metricool free-plan limit"
+    },
+    "ana": {
+      "brand": 8917569,
+      "scheduled_for": "2026-12-18T11:00:00+01:00",
+      "post_ids": {
+        "instagram": 474149279
+      }
     }
   },
   {
@@ -39,6 +46,13 @@
       "tiktok": 469044513,
       "youtube": 469044524,
       "facebook": 469044538
+    },
+    "ana": {
+      "brand": 8917569,
+      "scheduled_for": "2026-12-18T16:00:00+01:00",
+      "post_ids": {
+        "instagram": 474149295
+      }
     }
   },
   {
@@ -51,6 +65,13 @@
     "post_ids": {
       "tiktok": 470898417,
       "youtube": 470898445
+    },
+    "ana": {
+      "brand": 8917569,
+      "scheduled_for": "2026-12-18T22:00:00+01:00",
+      "post_ids": {
+        "instagram": 474149325
+      }
     }
   }
 ]
