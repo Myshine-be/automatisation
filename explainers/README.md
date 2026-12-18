@@ -39,3 +39,6 @@ explainers/inbox/2026-12-15_how-to-use-airtags.json
 ## Channel watermark
 
 Every new video must include the burned-in text `@whatdoyoudonow` throughout, including the opening and ending. Use small readable semi-transparent white lettering with a subtle dark shadow. Keep it inside safe margins and clear of captions, titles, Canary, essential demonstration objects and platform interface regions. Verify the placement in beginning, middle and ending frames before delivery. Apply this to fallback videos too. Previously scheduled or posted videos do not need replacement for this change.
+
+## Brand (from 18/12/2026)
+Explainers are posted ONLY on the separate Metricool brand **Dailyexplainedbyana** (brand id 8917569), on whatever networks are connected there. They no longer go to the WhatDoYouDoNow brand (8832947), which is only for The Silent City.
