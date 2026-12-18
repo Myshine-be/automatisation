@@ -42,3 +42,7 @@ Every new video must include the burned-in text `@dailyexplainedbyana` throughou
 
 ## Brand (from 18/12/2026)
 Explainers are posted ONLY on the separate Metricool brand **Dailyexplainedbyana** (brand id 8917569), on whatever networks are connected there. They no longer go to the WhatDoYouDoNow brand (8832947), which is only for The Silent City.
+
+## Ana voice delivery
+
+Use the original Ana US voice from text-to-speech.online, keeping its natural pitch and timbre. For new videos aim for approximately 8% faster speech, conversational phrasing and shorter excessive pauses. Do not substitute Jenny, Aria or Michelle. Use pitch-preserving tempo adjustment if needed, retime captions and beak animation, and verify intelligibility. Keep previously published or scheduled videos unchanged.
