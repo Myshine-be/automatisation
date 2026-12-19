@@ -1,0 +1,26 @@
+{
+  "title": "Why Does a Straw Look Bent?",
+  "topic": "Refraction: apparent displacement of a straw in water",
+  "summary": "Scientist Ana demonstrates how refraction shifts the apparent position of an underwater straw. Animated rays show light changing direction at the water surface.",
+  "hook": "Why does a straw look bent in water?",
+  "hashtags": [
+    "science",
+    "refraction",
+    "opticalillusion",
+    "dailyexplainedbyana"
+  ],
+  "publication_date": "2026-12-19",
+  "duration_seconds": 25,
+  "voice": "Original Ana US from text-to-speech.online, pitch-preserving 1.08x; captions retimed and beak driven by narration",
+  "watermark": "@dailyexplainedbyana throughout",
+  "music": "Original synthesized pentatonic instrumental, ducked under voice, with synchronized original effects",
+  "inspiration_urls": [
+    "https://www.youtube.com/watch?v=SeaWCamCHWQ",
+    "https://www.youtube.com/watch?v=jxptCXHLxKQ"
+  ],
+  "factual_urls": [
+    "https://www.amnh.org/explore/ology/physics/see-the-light2/refraction"
+  ],
+  "topic_selection": "Previously popular visual question: retrieved indexed results reported 759.2K views for AumSum and 283.2K for Khan Academy; compared against ice (already used) and lower-view standalone straw demos. Not represented as a current trend. Original script and programmed models.",
+  "visual_note": "Illustrative cutaway and ray diagram; displacement exaggerated for clarity, not a quantitative optical simulation."
+}
