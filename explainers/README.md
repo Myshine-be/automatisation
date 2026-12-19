@@ -31,7 +31,7 @@ explainers/inbox/2026-12-15_how-to-use-airtags.json
 
 - Every day, take the oldest video in `inbox/` that is not yet in `posted.json`.
 - Schedule it through Metricool (brand 8832947) on Instagram Reels, TikTok and YouTube Shorts. Also post to Facebook if a Facebook page is connected.
-- Post time is 16:00 US Eastern (22:00 Europe/Brussels).
+- Post time is 16:00 US Eastern (10:30 Europe/Brussels).
 - The media URL is `https://raw.githubusercontent.com/Myshine-be/automatisation/main/explainers/inbox/<file>.mp4`.
 - After scheduling, add an entry to `posted.json`: `{file, scheduled_for, networks, post_ids}`.
 - Do not delete videos. The repo is public, so never put secrets or private data here.
